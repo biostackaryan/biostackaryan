@@ -1,118 +1,156 @@
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-dark.svg" width="100%" alt="Aryan Dutt. Computational Biology, Scientific Computing, AI for Biology.">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Aryan Dutt. Computational Biology, Bioinformatics, AI/ML. A DNA double helix over a coding sequence that translates to the letters of his name.">
 </picture>
-
-## About
-
-I'm Aryan, a B.Sc. Biotechnology student at TERI School of Advanced Studies, New Delhi (2025–2029). I'm interested in the parts of biology you can investigate with code: sequences, structures, interaction networks, and the literature that describes them.
-
-I work mostly in Python on Linux. I'm still early in this field, so I spend a lot of my time understanding why a method works before I rely on its output.
-
-## Technical focus
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-compbio.svg" width="28" height="28" alt="DNA helix icon"><br>
-      <strong>Computational Biology &amp; Bioinformatics</strong><br>
-      Sequence and structure analysis, biological databases, and network-level views of biological systems.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-ml.svg" width="28" height="28" alt="Connected nodes icon"><br>
-      <strong>Machine Learning &amp; Scientific NLP</strong><br>
-      Classical models for biological data, graph-based learning, and text processing for scientific literature.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-drug.svg" width="28" height="28" alt="Molecular ring icon"><br>
-      <strong>Computational Drug Discovery</strong><br>
-      Molecular docking, ADMET profiling, and molecular dynamics simulation.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-software.svg" width="28" height="28" alt="Terminal window icon"><br>
-      <strong>Scientific Software Engineering</strong><br>
-      Python tools and small web apps that make biological data easier to query and inspect.
-    </td>
-  </tr>
-</table>
-
-## Toolkit
-
-Tools I have worked with. Depth varies, and I'm still learning many of them.
-
-| Area | Tools |
-| :--- | :--- |
-| **Programming** | Python · Bash · C · Linux · Git |
-| **Bioinformatics** | Biopython · BLAST · NCBI Entrez · PubMed · KEGG · RCSB PDB |
-| **Drug discovery** | AutoDock Vina · PyMOL · GROMACS · docking · ADMET · molecular dynamics |
-| **Machine learning** | scikit-learn · XGBoost · Random Forest · NumPy · Pandas · Transformers · NLP |
-| **Engineering** | VS Code · WSL · Streamlit · Hugging Face |
-
-## Selected public work
-
-### [HelixMind](https://github.com/biostackaryan/helixmind)
-
-A browser-based bioinformatics toolkit, built in 2025, that puts common lookups and sequence checks in one interface.
-
-| Module | What it does |
-| :--- | :--- |
-| **Sequences** | Parses FASTA files, reports length and GC content, and plots both as a heatmap |
-| **BLAST** | Runs `blastn` against a local BLAST+ database or NCBI's online service |
-| **Databases** | Searches PubMed, and KEGG by pathway or EC number |
-| **Structures** | Renders PDB entries and PubChem compounds in 3D with 3Dmol.js |
-
-`Python` `Dash` `Plotly` `Biopython` `Pandas`
-
-[Source code](https://github.com/biostackaryan/helixmind) · [Live demo](https://huggingface.co/spaces/Biostackaryan/helixmind)
-
-The demo sleeps when idle. If it does, press restart and allow about a minute.
-
-## Scientific problem solving
-
-I use [Rosalind](https://rosalind.info/users/aryann/) to practise bioinformatics algorithms in Python. So far that covers transcription and translation, GC content, Hamming distance, Mendelian inheritance, motif finding, and consensus profiles.
-
-[Rosalind profile](https://rosalind.info/users/aryann/) · [My solutions](https://github.com/biostackaryan/Rosalind_Solutions)
-
-## Professional development
-
-**Experience**
-
-- **AI/ML Intern, Biotechnika** (remote, Jun–Aug 2026): machine learning, bioinformatics, and NLP in Python.
-- **Freelance**: computational drug discovery work, available through [Fiverr](https://www.fiverr.com/biostackaryan).
-
-**Verified certificates**
-
-- University of Michigan, via Coursera: [Getting Started with Python](https://coursera.org/share/c4be46282b30914291ef866f9c0377e0) · [Python Data Structures](https://coursera.org/share/a8a3de452460967880505647bf31c139) · [Using Python to Access Web Data](https://coursera.org/share/4bf42aca2e62368983b956c0494987d7)
-- Coursera guided projects: [Access Bioinformatics Databases with Biopython](https://coursera.org/share/9e0949b39df5b1268ec541e534e67565) · [Python for Data Visualization](https://coursera.org/share/7da1dce4e8d477142c49386817b3666c)
-
-[Certificate details](https://github.com/biostackaryan/certificates-bioinformatics)
-
-## GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,contribs&amp;card_width=495&amp;line_height=37&amp;custom_title=Overview&amp;bg_color=0D1117&amp;title_color=10B981&amp;icon_color=34D399&amp;text_color=94A3B8">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,contribs&amp;card_width=495&amp;line_height=37&amp;custom_title=Overview&amp;bg_color=FFFFFF&amp;title_color=047857&amp;icon_color=059669&amp;text_color=475569">
-    <img src="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,contribs&amp;card_width=495&amp;line_height=37&amp;custom_title=Overview&amp;bg_color=0D1117&amp;title_color=10B981&amp;icon_color=34D399&amp;text_color=94A3B8" width="400" alt="Live GitHub statistics for biostackaryan: stars, commits in the last year, and issues">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=biostackaryan&amp;hide_border=true&amp;background=0D1117&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=10B981&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;stroke=1F2937">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=biostackaryan&amp;hide_border=true&amp;background=FFFFFF&amp;ring=059669&amp;fire=059669&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;currStreakLabel=047857&amp;sideLabels=475569&amp;dates=475569&amp;stroke=E2E8F0">
-    <img src="https://streak-stats.demolab.com/?user=biostackaryan&amp;hide_border=true&amp;background=0D1117&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=10B981&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;stroke=1F2937" width="400" alt="Live contribution totals and streaks for biostackaryan">
-  </picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph for the past year, traversed by an animated snake">
-  </picture>
+  <a href="https://linkedin.com/in/aryan-dutt-4a0986371"><img src="./assets/badges/social-linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="https://github.com/biostackaryan"><img src="./assets/badges/social-github.svg" height="34" alt="GitHub"></a>
+  <a href="https://kaggle.com/biostackaryan"><img src="./assets/badges/social-kaggle.svg" height="34" alt="Kaggle"></a>
+  <a href="https://huggingface.co/Biostackaryan"><img src="./assets/badges/social-hugging-face.svg" height="34" alt="Hugging Face"></a>
+  <a href="mailto:aryann.dutt0@gmail.com"><img src="./assets/badges/social-email.svg" height="34" alt="Email"></a>
+  <a href="https://www.fiverr.com/biostackaryan"><img src="./assets/badges/social-fiverr.svg" height="34" alt="Fiverr"></a>
+  <a href="https://rosalind.info/users/aryann/"><img src="./assets/badges/social-rosalind.svg" height="34" alt="Rosalind"></a>
+  <a href="https://github.com/biostackaryan"><img src="https://hits.sh/github.com/biostackaryan.svg?label=profile%20views&amp;color=047857&amp;labelColor=0B1512&amp;style=for-the-badge" height="34" alt="Profile views"></a>
 </p>
 
-## Connect
+<h3><img src="./assets/cmd-whoami.svg" width="100%" height="46" alt="$ whoami"></h3>
 
-[LinkedIn](https://linkedin.com/in/aryan-dutt-4a0986371) · [Kaggle](https://kaggle.com/biostackaryan) · [Hugging Face](https://huggingface.co/Biostackaryan) · [Rosalind](https://rosalind.info/users/aryann/) · [Email](mailto:aryann.dutt0@gmail.com)
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg">
+  <img src="./assets/whoami.svg" width="100%" alt="Python class AryanDutt. Degree: B.Sc. Biotechnology, TERI School of Advanced Studies, 2025 to 2029. Into computational biology, scientific NLP, machine learning, drug discovery and scientific software. Its use method keeps reading until it understands a method, then runs it.">
+</picture>
+</p>
+
+<h3><img src="./assets/cmd-arsenal.svg" width="100%" height="46" alt="$ ls ~/arsenal"></h3>
+
+**Programming and scientific computing**
+
+<p>
+  <img src="./assets/badges/python.svg" height="34" alt="Python">
+  <img src="./assets/badges/c.svg" height="34" alt="C">
+  <img src="./assets/badges/bash.svg" height="34" alt="Bash">
+  <img src="./assets/badges/linux.svg" height="34" alt="Linux">
+  <img src="./assets/badges/wsl.svg" height="34" alt="WSL">
+</p>
+
+**Bioinformatics**
+
+<p>
+  <img src="./assets/badges/biopython.svg" height="34" alt="Biopython">
+  <img src="./assets/badges/blast.svg" height="34" alt="BLAST">
+  <img src="./assets/badges/ncbi.svg" height="34" alt="NCBI">
+  <img src="./assets/badges/pubmed.svg" height="34" alt="PubMed">
+  <img src="./assets/badges/kegg.svg" height="34" alt="KEGG">
+  <img src="./assets/badges/rcsb-pdb.svg" height="34" alt="RCSB PDB">
+</p>
+
+**Computational drug discovery**
+
+<p>
+  <img src="./assets/badges/autodock-vina.svg" height="34" alt="AutoDock Vina">
+  <img src="./assets/badges/pymol.svg" height="34" alt="PyMOL">
+  <img src="./assets/badges/gromacs.svg" height="34" alt="GROMACS">
+  <img src="./assets/badges/molecular-docking.svg" height="34" alt="Molecular Docking">
+  <img src="./assets/badges/molecular-dynamics.svg" height="34" alt="Molecular Dynamics">
+  <img src="./assets/badges/admet.svg" height="34" alt="ADMET">
+</p>
+
+**AI and machine learning**
+
+<p>
+  <img src="./assets/badges/scikit-learn.svg" height="34" alt="scikit-learn">
+  <img src="./assets/badges/xgboost.svg" height="34" alt="XGBoost">
+  <img src="./assets/badges/random-forest.svg" height="34" alt="Random Forest">
+  <img src="./assets/badges/transformers.svg" height="34" alt="Transformers">
+  <img src="./assets/badges/nlp.svg" height="34" alt="NLP">
+  <img src="./assets/badges/pandas.svg" height="34" alt="Pandas">
+  <img src="./assets/badges/numpy.svg" height="34" alt="NumPy">
+  <img src="./assets/badges/matplotlib.svg" height="34" alt="Matplotlib">
+  <img src="./assets/badges/seaborn.svg" height="34" alt="Seaborn">
+</p>
+
+**Development and engineering**
+
+<p>
+  <img src="./assets/badges/git.svg" height="34" alt="Git">
+  <img src="./assets/badges/github.svg" height="34" alt="GitHub">
+  <img src="./assets/badges/vs-code.svg" height="34" alt="VS Code">
+  <img src="./assets/badges/streamlit.svg" height="34" alt="Streamlit">
+  <img src="./assets/badges/hugging-face.svg" height="34" alt="Hugging Face">
+</p>
+
+<sub>Tools I have worked with, to varying depth.</sub>
+
+<h3><img src="./assets/cmd-interests.svg" width="100%" height="46" alt="$ ls ~/interests"></h3>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/interests-mobile.svg">
+  <img src="./assets/interests.svg" width="100%" alt="Scientific interests: computational biology, biomedical machine learning, scientific NLP, biological network analysis, computational drug discovery and scientific software engineering.">
+</picture>
+</p>
+
+<h3><img src="./assets/cmd-projects.svg" width="100%" height="46" alt="$ ls ~/projects --public"></h3>
+
+<p align="center">
+<a href="https://github.com/biostackaryan/helixmind">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/helixmind-mobile.svg">
+  <img src="./assets/helixmind.svg" width="100%" alt="HelixMind, a bioinformatics toolkit in the browser. Length and GC content from FASTA, local or online BLAST, PubMed and KEGG search, PDB and PubChem structures in 3D. Built with Python, Dash, Plotly, Biopython and Pandas.">
+</picture>
+</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/biostackaryan/helixmind">Source code</a> &nbsp;|&nbsp; <a href="https://huggingface.co/spaces/Biostackaryan/helixmind">Live demo</a> (if it is asleep, press restart and allow about a minute)
+</p>
+
+<p align="center">
+  <a href="https://github.com/biostackaryan/Rosalind_Solutions"><img src="./assets/card-rosalind.svg" width="412" alt="Rosalind Solutions: Python answers to Rosalind problems, from counting nucleotides to consensus profiles."></a>
+  <a href="https://github.com/biostackaryan/bioinformatics-projects"><img src="./assets/card-gc-content.svg" width="412" alt="GC Content Calculator: a notebook that measures GC content across E. coli coding sequences."></a>
+</p>
+
+<h3><img src="./assets/cmd-experience.svg" width="100%" height="46" alt="$ cat experience.log"></h3>
+
+| Experience | |
+| :--- | :--- |
+| **AI/ML Intern, Biotechnika** | Remote, June to August 2026. Machine learning, bioinformatics and NLP in Python. |
+| **Freelance** | Computational drug discovery, through [Fiverr](https://www.fiverr.com/biostackaryan). |
+
+| Certificate | Issuer |
+| :--- | :--- |
+| [Getting Started with Python](https://coursera.org/share/c4be46282b30914291ef866f9c0377e0) | University of Michigan, Coursera |
+| [Python Data Structures](https://coursera.org/share/a8a3de452460967880505647bf31c139) | University of Michigan, Coursera |
+| [Using Python to Access Web Data](https://coursera.org/share/4bf42aca2e62368983b956c0494987d7) | University of Michigan, Coursera |
+| [Access Bioinformatics Databases with Biopython](https://coursera.org/share/9e0949b39df5b1268ec541e534e67565) | Coursera project |
+| [Python for Data Visualization](https://coursera.org/share/7da1dce4e8d477142c49386817b3666c) | Coursera project |
+
+Every title links to its verification page, and the full list is in [certificates-bioinformatics](https://github.com/biostackaryan/certificates-bioinformatics). I also practise on [Rosalind](https://rosalind.info/users/aryann/), where I have worked through GC content, Hamming distance, translation, motifs and consensus profiles.
+
+<h3><img src="./assets/cmd-activity.svg" width="100%" height="46" alt="$ git log --stat"></h3>
+
+<p align="center">
+  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_rank=true&amp;card_width=495&amp;line_height=28&amp;custom_title=GitHub%20stats&amp;icon_color=10B981&amp;border_radius=10&amp;border_color=1F3B31&amp;bg_color=080C0B&amp;title_color=34D399&amp;text_color=C7D7D0" width="478" alt="GitHub statistics for biostackaryan">
+  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api/top-langs/?username=biostackaryan&amp;layout=donut&amp;size_weight=0.5&amp;count_weight=0.5&amp;custom_title=Most%20used%20languages&amp;border_radius=10&amp;border_color=1F3B31&amp;bg_color=080C0B&amp;title_color=34D399&amp;text_color=C7D7D0" width="338" alt="Most used languages">
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com/?user=biostackaryan&amp;border_radius=10&amp;border=1F3B31&amp;background=080C0B&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=34D399&amp;sideLabels=C7D7D0&amp;dates=7F9A8F&amp;stroke=1F3B31">
+  <img src="https://streak-stats.demolab.com/?user=biostackaryan&amp;card_width=846&amp;border_radius=10&amp;border=1F3B31&amp;background=080C0B&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=34D399&amp;sideLabels=C7D7D0&amp;dates=7F9A8F&amp;stroke=1F3B31" width="100%" alt="Contribution totals and streaks">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/biostackaryan/biostackaryan/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake eating its way through the past year of contributions">
+</picture>
+</p>
+
+<img src="./assets/footer.svg" width="100%" height="120" alt="$ exit">
