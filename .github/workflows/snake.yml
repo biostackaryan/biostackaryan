@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: biostackaryan
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#34D399&color_dots=#0F1D18,#064E3B,#047857,#10B981,#6EE7B7
-            dist/github-contribution-grid-snake.svg?color_snake=#047857&color_dots=#E3EFEA,#A7F3D0,#34D399,#10B981,#065F46
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#DDBB88&color_dots=#1A212B,#27405F,#3B6496,#5F97DA,#A9CBF5
+            dist/github-contribution-grid-snake.svg?color_snake=#B07A2A&color_dots=#EBEEF2,#C6DAF2,#8AB8F0,#5F97DA,#2F5F9E
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

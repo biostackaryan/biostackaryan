@@ -13,7 +13,7 @@
   <a href="mailto:aryann.dutt0@gmail.com"><img src="./assets/badges/social-email.svg" height="34" alt="Email"></a>
   <a href="https://www.fiverr.com/biostackaryan"><img src="./assets/badges/social-fiverr.svg" height="34" alt="Fiverr"></a>
   <a href="https://rosalind.info/users/aryann/"><img src="./assets/badges/social-rosalind.svg" height="34" alt="Rosalind"></a>
-  <a href="https://github.com/biostackaryan"><img src="https://hits.sh/github.com/biostackaryan.svg?label=profile%20views&amp;color=047857&amp;labelColor=0B1512&amp;style=for-the-badge" height="34" alt="Profile views"></a>
+  <a href="https://github.com/biostackaryan"><img src="https://hits.sh/github.com/biostackaryan.svg?label=profile%20views&amp;color=34557C&amp;labelColor=12171F&amp;style=for-the-badge" height="34" alt="Profile views"></a>
 </p>
 
 <h3><img src="./assets/cmd-whoami.svg" width="100%" height="46" alt="$ whoami"></h3>
@@ -134,14 +134,14 @@ Every title links to its verification page, and the full list is in [certificate
 <h3><img src="./assets/cmd-activity.svg" width="100%" height="46" alt="$ git log --stat"></h3>
 
 <p align="center">
-  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_rank=true&amp;card_width=495&amp;line_height=28&amp;custom_title=GitHub%20stats&amp;icon_color=10B981&amp;border_radius=10&amp;border_color=1F3B31&amp;bg_color=080C0B&amp;title_color=34D399&amp;text_color=C7D7D0" width="478" alt="GitHub statistics for biostackaryan">
-  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api/top-langs/?username=biostackaryan&amp;layout=donut&amp;size_weight=0.5&amp;count_weight=0.5&amp;custom_title=Most%20used%20languages&amp;border_radius=10&amp;border_color=1F3B31&amp;bg_color=080C0B&amp;title_color=34D399&amp;text_color=C7D7D0" width="338" alt="Most used languages">
+  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api?username=biostackaryan&amp;show_icons=true&amp;hide_rank=true&amp;card_width=495&amp;line_height=28&amp;custom_title=GitHub%20stats&amp;icon_color=5F97DA&amp;border_radius=10&amp;border_color=2B333E&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=C3CBD5" width="478" alt="GitHub statistics for biostackaryan">
+  <img src="https://github-readme-stats-biostackaryan1.vercel.app/api/top-langs/?username=biostackaryan&amp;layout=donut&amp;size_weight=0.5&amp;count_weight=0.5&amp;custom_title=Most%20used%20languages&amp;border_radius=10&amp;border_color=2B333E&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=C3CBD5" width="338" alt="Most used languages">
 </p>
 
 <p align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com/?user=biostackaryan&amp;border_radius=10&amp;border=1F3B31&amp;background=080C0B&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=34D399&amp;sideLabels=C7D7D0&amp;dates=7F9A8F&amp;stroke=1F3B31">
-  <img src="https://streak-stats.demolab.com/?user=biostackaryan&amp;card_width=846&amp;border_radius=10&amp;border=1F3B31&amp;background=080C0B&amp;ring=10B981&amp;fire=34D399&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=34D399&amp;sideLabels=C7D7D0&amp;dates=7F9A8F&amp;stroke=1F3B31" width="100%" alt="Contribution totals and streaks">
+  <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com/?user=biostackaryan&amp;border_radius=10&amp;border=2B333E&amp;background=0D1117&amp;ring=5F97DA&amp;fire=8AB8F0&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=8AB8F0&amp;sideLabels=C3CBD5&amp;dates=8B97A5&amp;stroke=2B333E">
+  <img src="https://streak-stats.demolab.com/?user=biostackaryan&amp;card_width=846&amp;border_radius=10&amp;border=2B333E&amp;background=0D1117&amp;ring=5F97DA&amp;fire=8AB8F0&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=8AB8F0&amp;sideLabels=C3CBD5&amp;dates=8B97A5&amp;stroke=2B333E" width="100%" alt="Contribution totals and streaks">
 </picture>
 </p>
 
